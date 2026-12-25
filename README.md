@@ -10,7 +10,7 @@ A small macOS app that removes other apps along with the files they leave behind
 brew install --cask kaihiwatari8/tap/siphon
 ```
 
-This version is not notarised by Apple, so macOS blocks it the first time you open it. [How to allow it](https://siphon.jaypr.io/install/#first-open).
+This version is not notarised by Apple, so macOS blocks it the first time you open it. [How to allow it](https://siphon.docs.jaypr.io/install/#first-open).
 
 | To | Run |
 |---|---|
@@ -18,7 +18,7 @@ This version is not notarised by Apple, so macOS blocks it the first time you op
 | Remove | `brew uninstall --cask siphon` |
 | Remove with settings and history | `brew uninstall --cask --zap siphon` |
 
-Read the [documentation](https://siphon.jaypr.io) or [report a problem](https://github.com/KaiHiwatari8/homebrew-tap/issues).
+Read the [documentation](https://siphon.docs.jaypr.io) or [report a problem](https://github.com/KaiHiwatari8/homebrew-tap/issues).
 
 ## Publish a new version
 

@@ -6,7 +6,7 @@ cask "siphon" do
       verified: "github.com/KaiHiwatari8/homebrew-tap/"
   name "Siphon"
   desc "Removes apps with the files they leave behind, and clears safe caches"
-  homepage "https://siphon.jaypr.io/"
+  homepage "https://siphon.docs.jaypr.io/"
 
   livecheck do
     url :url
@@ -32,6 +32,6 @@ cask "siphon" do
     To allow it, try to open Siphon once, then go to
     System Settings > Privacy & Security and choose Open Anyway.
 
-    More: https://siphon.jaypr.io/install/#first-open
+    More: https://siphon.docs.jaypr.io/install/#first-open
   EOS
 end
