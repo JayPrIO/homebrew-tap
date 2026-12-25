@@ -2,8 +2,7 @@ cask "siphon" do
   version "0.1.0"
   sha256 "5e10aa8810ba2dbaeb25088684e2f42e52b85390783f803931a777c424a6fa72"
 
-  url "https://github.com/KaiHiwatari8/homebrew-tap/releases/download/siphon-#{version}/Siphon-#{version}.dmg",
-      verified: "github.com/KaiHiwatari8/homebrew-tap/"
+  url "https://github.com/KaiHiwatari8/homebrew-tap/releases/download/siphon-#{version}/Siphon-#{version}.dmg"
   name "Siphon"
   desc "Removes apps with the files they leave behind, and clears safe caches"
   homepage "https://siphon.docs.jaypr.io/"
